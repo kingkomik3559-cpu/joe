@@ -1,0 +1,16 @@
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Download and build mg
+        run: |
+          curl -LO https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.6/joe-4.6.tar.gz/download
+          cd mg-4.8
+          ./configure
+          make
+
+      - name: Upload compiled binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: joe-macos-binary
+          path: joe-4.8/src/joe
