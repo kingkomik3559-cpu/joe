@@ -4,7 +4,8 @@ jobs:
     steps:
       - name: Download and build joe
         run: |
-          curl -LO https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.6/joe-4.6.tar.gz/download
+          curl -L https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.6/joe-4.6.tar.gz/download -o joe-4.6.tar.gz
+          tar -xzf joe-4.6.tar.gz
           cd joe-4.6
           ./configure
           make
@@ -14,6 +15,7 @@ jobs:
         with:
           name: joe-macos-binary
           path: joe-4.6/src/joe
+
 
 on:
   push:
