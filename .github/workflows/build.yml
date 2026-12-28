@@ -16,7 +16,6 @@ jobs:
           name: joe-macos-binary
           path: joe-4.6/src/joe
 
-
 on:
   push:
     branches: [ main ]
