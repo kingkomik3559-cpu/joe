@@ -5,6 +5,7 @@ jobs:
       - name: Download and build joe
         run: |
           curl -LO https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.6/joe-4.6.tar.gz/download
+          cd joe-4.6
           ./configure
           make
 
@@ -12,7 +13,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: joe-macos-binary
-          path: joe-4.8/src/joe
+          path: joe-4.6/src/joe
 
 on:
   push:
