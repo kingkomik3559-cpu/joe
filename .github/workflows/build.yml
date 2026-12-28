@@ -5,7 +5,7 @@ jobs:
       - name: Download and build joe
         run: |
           curl -LO https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.6/joe-4.6.tar.gz/download
-          cd mg-4.8
+          cd joe-4.8
           ./configure
           make
 
