@@ -14,3 +14,7 @@ jobs:
         with:
           name: joe-macos-binary
           path: joe-4.8/src/joe
+
+on:
+  push:
+    branches: [ main ]
